@@ -1,0 +1,255 @@
+.visitor-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.visitor-kpi {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.visitor-kpi p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.visitor-kpi b {
+  display: block;
+  margin-top: 8px;
+  color: var(--dark);
+  font-size: 28px;
+  font-weight: 950;
+}
+
+.visitor-kpi span {
+  display: block;
+  margin-top: 8px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.visitor-kpi.warn b,
+.visitor-kpi.warn span {
+  color: var(--orange);
+}
+
+.visitor-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(340px, 0.65fr);
+  gap: 22px;
+}
+
+.visitor-select,
+.visitor-search input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f8fafc;
+  padding: 12px 14px;
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.visitor-search {
+  margin-bottom: 16px;
+}
+
+.visitor-table-wrap {
+  overflow-x: auto;
+  margin: -10px;
+}
+
+.visitor-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.visitor-table th {
+  padding: 14px 16px;
+  text-align: left;
+  color: var(--muted);
+  background: #f8fafc;
+  font-size: 11px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.visitor-table td {
+  padding: 14px 16px;
+  border-top: 1px solid var(--line);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.visitor-table td b,
+.visitor-table td span {
+  display: block;
+}
+
+.visitor-table td span {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.visitor-table tr.selected-row td,
+.visitor-table tr:hover td {
+  background: #fff7ed;
+}
+
+.visitor-status {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 5px 9px;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.visitor-status.ok { background: #ecfdf5; color: #059669; }
+.visitor-status.wait { background: #fffbeb; color: #d97706; }
+.visitor-status.danger { background: #fef2f2; color: #dc2626; }
+.visitor-status.neutral { background: #f1f5f9; color: #64748b; }
+
+.visitor-profile-head {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.visitor-avatar {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: var(--dark);
+  color: #fff;
+  font-size: 22px;
+  font-weight: 950;
+}
+
+.visitor-profile-head h3,
+.visitor-profile-head p {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.visitor-profile-head h3 {
+  color: var(--dark);
+  font-size: 22px;
+  font-weight: 950;
+}
+
+.visitor-profile-head p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.visitor-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.visitor-detail-list span {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.visitor-detail-list b {
+  color: var(--dark);
+  text-align: right;
+}
+
+.visitor-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.visitor-actions button {
+  min-height: 40px;
+  border-radius: 12px;
+  color: #fff;
+  background: var(--dark);
+  font-weight: 900;
+}
+
+.visitor-actions button.danger {
+  background: #dc2626;
+}
+
+.visitor-actions button.release {
+  background: #059669;
+}
+
+.visitor-memo {
+  display: block;
+  margin-top: 16px;
+}
+
+.visitor-memo span {
+  display: block;
+  margin-bottom: 8px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.visitor-memo textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f8fafc;
+  padding: 12px 14px;
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+@media (max-width: 1100px) {
+  .visitor-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visitor-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .visitor-kpi-grid,
+  .visitor-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .visitor-profile-head {
+    grid-template-columns: 54px minmax(0, 1fr);
+  }
+}
